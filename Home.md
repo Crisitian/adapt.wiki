@@ -1,0 +1,1 @@
+Prototipos y modelos son la base principal de desarrollo del proyecto
